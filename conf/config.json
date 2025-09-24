@@ -1,0 +1,7 @@
+{
+  "LOKI_URL": "http://172.21.0.237:32537/loki/api/v1/push",
+  "DATA_DIR": "../data/",
+  "DEDUPLICATE": 0,
+  "PUSH_INTERVAL_SECONDS": 30,
+  "ENABLE_DETAILED": false
+}
