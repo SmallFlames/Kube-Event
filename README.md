@@ -36,7 +36,7 @@ Kube-Event 是一个轻量级工具，用于采集 **Kubernetes Events** 并推�
 > 需在 **K8s Master 节点** 部署。
 
 ```bash
-# 1. 下载软件
+# 1. 下载并解压软件
 tar xf kube-event.tar.gz && cd kube-event
 
 # 2. 修改配置文件（主要修改 Loki 地址）
